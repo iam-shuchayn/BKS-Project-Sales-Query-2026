@@ -13,11 +13,8 @@
 body{
     font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
     background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
-    min-height:100vh;
-    padding:15px;
+    min-height:100vh;padding:15px;
 }
-
-/* Client Form */
 .client-container{max-width:600px;margin:auto;position:relative;}
 .client-card{
     background:#fff;border-radius:16px;padding:20px;
@@ -45,13 +42,11 @@ textarea{min-height:100px;resize:vertical;}
 .btn-primary:active{opacity:.8;transform:scale(0.98);}
 .required-field::after{content:" *";color:#d32f2f;}
 
-/* Admin Button */
 .admin-corner-btn{
     position:absolute;top:12px;right:12px;width:auto;
     padding:8px 16px;font-size:13px;border-radius:20px;
     background:#222;color:#fff;border:none;cursor:pointer;z-index:10;
 }
-.admin-corner-btn:active{background:#444;}
 
 .message{
     margin-top:15px;padding:12px;border-radius:10px;
@@ -69,11 +64,9 @@ textarea{min-height:100px;resize:vertical;}
 }
 @keyframes spin{to{transform:rotate(360deg)}}
 
-/* Login Modal */
 .login-overlay{
     display:none;position:fixed;top:0;left:0;width:100%;height:100%;
-    background:rgba(0,0,0,0.7);justify-content:center;align-items:center;z-index:1000;
-    padding:20px;
+    background:rgba(0,0,0,0.7);justify-content:center;align-items:center;z-index:1000;padding:20px;
 }
 .login-overlay.active{display:flex;}
 .login-box{
@@ -81,7 +74,6 @@ textarea{min-height:100px;resize:vertical;}
     max-width:380px;width:100%;position:relative;
 }
 .login-box h2{text-align:center;margin-bottom:15px;color:#333;font-size:22px;}
-.login-box input{margin-bottom:12px;}
 .login-close{
     position:absolute;top:12px;right:12px;background:none;
     border:none;font-size:22px;cursor:pointer;color:#999;padding:5px;
@@ -92,11 +84,9 @@ textarea{min-height:100px;resize:vertical;}
 }
 .login-error.show{display:block;}
 
-/* Admin Panel */
 .admin-overlay{
     display:none;position:fixed;top:0;left:0;width:100%;height:100%;
     background:#f5f5f5;z-index:999;overflow-y:auto;
-    -webkit-overflow-scrolling:touch;
 }
 .admin-overlay.active{display:block;}
 .admin-container{max-width:100%;margin:auto;padding:12px;}
@@ -110,47 +100,35 @@ textarea{min-height:100px;resize:vertical;}
 .btn-sm{
     padding:8px 12px;font-size:12px;border-radius:8px;border:none;
     font-weight:bold;cursor:pointer;width:auto;
-    -webkit-tap-highlight-color:transparent;
 }
 .btn-outline{background:#fff;color:#667eea;border:1.5px solid #667eea;}
 .btn-danger{background:#d32f2f;color:#fff;}
 .btn-logout{background:#ff5252;color:#fff;}
 
-/* Stats */
 .stats{
     display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px;
 }
 @media(min-width:768px){.stats{grid-template-columns:repeat(4,1fr);}}
 .stat-card{
     background:#fff;padding:15px;border-radius:12px;text-align:center;cursor:pointer;
-    box-shadow:0 2px 8px rgba(0,0,0,0.05);
 }
 .stat-card:active{transform:scale(0.97);}
 .stat-card h3{color:#666;font-size:11px;margin-bottom:5px;text-transform:uppercase;}
 .stat-number{font-size:28px;font-weight:bold;color:#667eea;}
 
-/* Filters */
 .filters{
     background:#fff;padding:15px;border-radius:12px;
-    margin-bottom:12px;display:grid;
-    grid-template-columns:1fr;gap:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom:12px;display:grid;grid-template-columns:1fr;gap:10px;
 }
 @media(min-width:600px){.filters{grid-template-columns:repeat(2,1fr);}}
 @media(min-width:900px){.filters{grid-template-columns:repeat(5,1fr);}}
 .filter-group{display:flex;flex-direction:column;gap:3px;}
 .filter-group label{font-size:11px;font-weight:bold;color:#555;margin:0;}
 .filter-group input,.filter-group select{
-    padding:10px;border:1.5px solid #ddd;border-radius:8px;font-size:14px;
-    margin:0;background:#fafafa;
+    padding:10px;border:1.5px solid #ddd;border-radius:8px;font-size:14px;margin:0;
 }
 
-/* Table */
-.table-container{
-    background:#fff;border-radius:12px;overflow-x:auto;
-    box-shadow:0 2px 8px rgba(0,0,0,0.05);
-    -webkit-overflow-scrolling:touch;
-}
+.table-container{background:#fff;border-radius:12px;overflow-x:auto;}
 table{width:100%;border-collapse:collapse;min-width:800px;}
 thead{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;}
 th{padding:12px 10px;text-align:left;font-size:11px;text-transform:uppercase;white-space:nowrap;}
@@ -164,12 +142,10 @@ tr:active td{background:#f5f5ff;}
 .status-reviewed{background:#e3f2fd;color:#1565c0;}
 .status-completed{background:#e8f5e9;color:#2e7d32;}
 .actions-col{display:flex;gap:4px;flex-wrap:wrap;}
-.btn-xs{padding:5px 8px;font-size:10px;border-radius:5px;width:auto;white-space:nowrap;}
+.btn-xs{padding:5px 8px;font-size:10px;border-radius:5px;width:auto;}
 
 .empty-state{text-align:center;padding:40px 20px;color:#999;}
-.empty-state h3{font-size:16px;margin-bottom:8px;}
 
-/* Detail Modal */
 .detail-modal{
     display:none;position:fixed;top:0;left:0;width:100%;height:100%;
     background:rgba(0,0,0,0.5);justify-content:center;align-items:center;
@@ -178,8 +154,7 @@ tr:active td{background:#f5f5ff;}
 .detail-modal.active{display:flex;}
 .modal-content{
     background:#fff;border-radius:16px;padding:20px;
-    max-width:500px;width:100%;max-height:85vh;overflow-y:auto;
-    position:relative;
+    max-width:500px;width:100%;max-height:85vh;overflow-y:auto;position:relative;
 }
 .modal-close{
     position:absolute;top:10px;right:10px;background:none;
@@ -190,38 +165,23 @@ tr:active td{background:#f5f5ff;}
 .modal-detail p{color:#333;font-size:14px;background:#f5f5f5;padding:10px;border-radius:8px;}
 .modal-actions{display:flex;gap:8px;margin-top:15px;flex-wrap:wrap;}
 
-/* Toast */
 .toast{
     position:fixed;bottom:20px;right:20px;left:20px;
     padding:12px 20px;border-radius:10px;color:#fff;
-    font-weight:bold;z-index:2000;display:none;text-align:center;
-    font-size:14px;box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    font-weight:bold;z-index:2000;display:none;text-align:center;font-size:14px;
 }
 .toast.show{display:block;animation:slideUp 0.3s ease;}
 .toast-success{background:#4caf50;}
 .toast-error{background:#d32f2f;}
 @keyframes slideUp{from{transform:translateY(50px);opacity:0}to{transform:translateY(0);opacity:1}}
-
-/* PWA Install Banner */
-.install-banner{
-    display:none;position:fixed;bottom:0;left:0;right:0;
-    background:#fff;padding:15px;box-shadow:0 -2px 10px rgba(0,0,0,0.1);
-    z-index:900;text-align:center;
-}
-.install-banner.show{display:block;}
-.install-banner button{
-    background:#667eea;color:#fff;border:none;padding:10px 25px;
-    border-radius:20px;font-weight:bold;margin-top:8px;cursor:pointer;
-}
 </style>
 </head>
 <body>
 
-<!-- CLIENT FORM -->
 <div class="client-container" id="clientSection">
     <div class="client-card">
         <button class="admin-corner-btn" onclick="showLogin()">🔒 Admin</button>
-        <h1>📝 BKS Project Sales Inquery 2026</h1>
+        <h1>📝 Client Query</h1>
         <form id="clientForm">
             <label class="required-field">Project Name</label>
             <input type="text" id="projectName" required placeholder="Enter project name">
@@ -258,7 +218,6 @@ tr:active td{background:#f5f5ff;}
     </div>
 </div>
 
-<!-- LOGIN -->
 <div class="login-overlay" id="loginOverlay">
     <div class="login-box">
         <button class="login-close" onclick="closeLogin()">✕</button>
@@ -272,7 +231,6 @@ tr:active td{background:#f5f5ff;}
     </div>
 </div>
 
-<!-- ADMIN -->
 <div class="admin-overlay" id="adminOverlay">
     <div class="admin-container">
         <div class="admin-header">
@@ -349,7 +307,6 @@ tr:active td{background:#f5f5ff;}
     </div>
 </div>
 
-<!-- DETAIL MODAL -->
 <div class="detail-modal" id="detailModal">
     <div class="modal-content">
         <button class="modal-close" onclick="closeDetailModal()">✕</button>
@@ -362,7 +319,6 @@ tr:active td{background:#f5f5ff;}
     </div>
 </div>
 
-<!-- TOAST -->
 <div class="toast" id="toast"></div>
 
 <script>
@@ -440,10 +396,7 @@ function doLogin(){
 
 document.getElementById("password").addEventListener("keypress",function(e){if(e.key==="Enter")doLogin();});
 
-function loadQueries(){
-    allQueries=JSON.parse(localStorage.getItem("queries")||"[]");
-    renderTable();updateStats();
-}
+function loadQueries(){allQueries=JSON.parse(localStorage.getItem("queries")||"[]");renderTable();updateStats();}
 
 function renderTable(){
     const search=(document.getElementById("searchInput")?.value||"").toLowerCase();
@@ -462,26 +415,18 @@ function renderTable(){
     });
     
     const tbody=document.getElementById("tableBody");
-    if(!filtered.length){
-        tbody.innerHTML='<tr><td colspan="8"><div class="empty-state"><h3>📭 No queries</h3></div></td></tr>';
-        return;
-    }
+    if(!filtered.length){tbody.innerHTML='<tr><td colspan="8"><div class="empty-state"><h3>📭 No queries</h3></div></td></tr>';return;}
     
     tbody.innerHTML=filtered.map((q,i)=>`
         <tr>
-            <td>${i+1}</td>
-            <td><strong>${esc(q.projectName)}</strong></td>
-            <td>${esc(q.scope.substring(0,40))}...</td>
-            <td>${esc(q.value||'-')}</td>
-            <td>${q.date}</td>
-            <td>${esc(q.person)}</td>
+            <td>${i+1}</td><td><strong>${esc(q.projectName)}</strong></td>
+            <td>${esc(q.scope.substring(0,40))}...</td><td>${esc(q.value||'-')}</td>
+            <td>${q.date}</td><td>${esc(q.person)}</td>
             <td><span class="status-badge status-${q.status||'pending'}">${q.status||'pending'}</span></td>
-            <td>
-                <div class="actions-col">
-                    <button class="btn-sm btn-primary btn-xs" onclick="viewDetail(${q.id})">👁️</button>
-                    <button class="btn-sm btn-danger btn-xs" onclick="deleteQuery(${q.id})">🗑️</button>
-                </div>
-            </td>
+            <td><div class="actions-col">
+                <button class="btn-sm btn-primary btn-xs" onclick="viewDetail(${q.id})">👁️</button>
+                <button class="btn-sm btn-danger btn-xs" onclick="deleteQuery(${q.id})">🗑️</button>
+            </div></td>
         </tr>
     `).join("");
 }
@@ -496,9 +441,7 @@ function updateStats(){
 function filterStatus(s){document.getElementById("filterStatus").value=s;renderTable();}
 
 function viewDetail(id){
-    const q=allQueries.find(x=>x.id===id);
-    if(!q)return;
-    currentId=id;
+    const q=allQueries.find(x=>x.id===id);if(!q)return;currentId=id;
     const s=q.status||"pending";
     document.getElementById("modalDetails").innerHTML=`
         <div class="modal-detail"><strong>Project</strong><p>${esc(q.projectName)}</p></div>
@@ -530,32 +473,18 @@ function changeStatus(){
 }
 
 function deleteCurrentQuery(){if(!currentId)return;deleteQuery(currentId);closeDetailModal();}
-function deleteQuery(id){
-    if(!confirm("Delete?"))return;
-    allQueries=allQueries.filter(q=>q.id!==id);
-    saveData();showToast("🗑️ Deleted!","error");
-}
-function clearAll(){
-    if(!confirm("Delete ALL?"))return;
-    allQueries=[];saveData();showToast("🗑️ Cleared!","error");
-}
+function deleteQuery(id){if(!confirm("Delete?"))return;allQueries=allQueries.filter(q=>q.id!==id);saveData();showToast("🗑️ Deleted!","error");}
+function clearAll(){if(!confirm("Delete ALL?"))return;allQueries=[];saveData();showToast("🗑️ Cleared!","error");}
 
-function saveData(){
-    localStorage.setItem("queries",JSON.stringify(allQueries));
-    loadQueries();updateStats();
-}
+function saveData(){localStorage.setItem("queries",JSON.stringify(allQueries));loadQueries();updateStats();}
 
 function exportCSV(){
     if(!allQueries.length){showToast("No data!","error");return;}
     let csv="ID,Project,Scope,Value,Date,Person,Note,Status\n";
-    allQueries.forEach(q=>{
-        csv+=`${q.id},"${q.projectName}","${q.scope}","${q.value||''}","${q.date}","${q.person}","${q.note||''}","${q.status||'pending'}"\n`;
-    });
+    allQueries.forEach(q=>{csv+=`${q.id},"${q.projectName}","${q.scope}","${q.value||''}","${q.date}","${q.person}","${q.note||''}","${q.status||'pending'}"\n`;});
     const blob=new Blob([csv],{type:"text/csv"});
-    const a=document.createElement("a");
-    a.href=URL.createObjectURL(blob);
-    a.download=`queries_${new Date().toISOString().split("T")[0]}.csv`;
-    a.click();showToast("📥 Exported!","success");
+    const a=document.createElement("a");a.href=URL.createObjectURL(blob);
+    a.download=`queries_${new Date().toISOString().split("T")[0]}.csv`;a.click();showToast("📥 Exported!","success");
 }
 
 function doLogout(){
